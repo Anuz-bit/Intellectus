@@ -1,4 +1,4 @@
-# Intellectus — Student Risk Analysis System 📊🎓
+# Intellectus — Student Risk Analysis System! 📊🎓
 
 [![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-blue)](#tech-stack)
 [![Backend](https://img.shields.io/badge/Backend-FastAPI-success)](#tech-stack)
